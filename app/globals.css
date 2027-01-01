@@ -19,3 +19,29 @@ button:active{transform:translate(1px,2px);box-shadow:none;border-color:#a96189 
 .profilePanel{border-top:5px solid #9b3d73}.columns{grid-template-columns:225px minmax(0,1fr)}.entry{border:1px solid #dfa4c3;border-radius:3px;background:#fffafd}.cursor{filter:drop-shadow(1px 1px 1px #666)}
 @media(max-width:700px){.columns{grid-template-columns:1fr}.mainNav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}.mainNav button{min-width:0;padding:10px 3px;font-size:12px}.mainNav .soundToggle{grid-column:1/-1;justify-self:end;padding:6px 10px}.folderGrid{grid-template-columns:1fr}.hero{padding:16px}.heroDecoration{font-size:21px}}
 @media(prefers-reduced-motion:reduce){button{transition:none}}
+
+/* 2005-2007 inspired McBling: compact layout, soft bevels, restrained pattern. */
+body{background:linear-gradient(125deg,#f9d5e5,#f3bed8 55%,#f7d6e7);color:#6d254b}
+.site{max-width:1060px}
+.hero{background:linear-gradient(110deg,#a32e70 0%,#d65b99 58%,#f2a8ce 100%);border:3px ridge #eeb4d2;box-shadow:0 3px 0 #c983a8}
+.heroInner{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.heroDecoration{font:bold 36px Georgia,serif;color:#ffe3f0;text-shadow:2px 2px #a63d76}
+button{background:linear-gradient(#fce1ee,#eeb1d0);border:2px solid;border-color:#fff0f8 #a86c8c #a86c8c #fff0f8;box-shadow:1px 1px 0 #c384a7;border-radius:6px;transition:filter .08s,transform .08s}
+button:hover{filter:brightness(1.035)}
+button:active{box-shadow:none;transform:translate(1px,1px);border-color:#ad6a90 #ffe5f2 #ffe5f2 #ad6a90}
+.mainNav{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin:16px 0}
+.mainNav>button{min-width:92px;padding:11px 16px}
+.mainNav .soundToggle{margin-left:auto;min-width:0;font-size:11px;background:linear-gradient(#ececef,#c6c5cd);color:#514454;border-color:#fff #8b8990 #8b8990 #fff}
+.explorePanel{background:#fff2f8;border:3px ridge #e5a3c5;border-radius:7px;padding:15px;margin-bottom:15px}
+.explorePanel>h2{margin:0 0 14px;font-size:18px;color:#8c245c}
+.folderGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.folder{background:#ffe6f2;border:2px solid #e5a9c8;padding:12px;border-radius:5px;min-width:0}
+.folder h3{margin:0 0 10px;font-size:14px;color:#8a2458;border-bottom:1px solid #dba0bf;padding-bottom:7px}
+.folderLinks{display:flex;flex-wrap:wrap;gap:7px}
+.folderLinks button{font-size:12px;padding:8px 10px}
+.panel{background:#fff5fa;border:2px solid #d995b7;box-shadow:1px 2px 0 #dca8c1}
+.panel h2{background:linear-gradient(#f1c2db,#e9a7ca);border:1px solid #d68fb5;box-shadow:inset 1px 1px #fff3f9;padding:10px}
+.profilePanel{border-top:5px solid #a74479}
+.columns{grid-template-columns:225px minmax(0,1fr);gap:14px}
+.entry{border:1px solid #dda3c2;background:#fffafd;border-radius:4px}
+@media(max-width:700px){.columns{grid-template-columns:1fr}.folderGrid{grid-template-columns:1fr}.mainNav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}.mainNav>button{min-width:0;padding:10px 3px;font-size:12px}.mainNav .soundToggle{grid-column:1/-1;justify-self:end;padding:6px 10px}.heroDecoration{font-size:25px}.explorePanel{padding:10px}.folderLinks button{flex:1 1 110px}}
