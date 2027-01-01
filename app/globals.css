@@ -158,3 +158,20 @@ button:active,.homeContact a:active{transform:translate(1px,1px);box-shadow:none
 .hero:before{content:"";position:absolute;left:0;right:0;bottom:0;height:10px;background-image:url("https://commons.wikimedia.org/wiki/Special:FilePath/Leopard_Icon.svg");background-size:68px 68px;background-position:center;opacity:.85;pointer-events:none}
 .explorePanel{border-top:10px solid transparent;border-image:none}
 .explorePanel:before{content:"";display:block;height:11px;margin:-15px -15px 14px;background-image:url("https://commons.wikimedia.org/wiki/Special:FilePath/Leopard_Icon.svg");background-size:72px 72px;background-position:center}
+
+
+/* Revamp branch: profile homepage and period-inspired print accents */
+:root{--rv-hot:#a81d5d;--rv-pink:#d94f8c;--rv-cream:#fff6fb}
+.profile{display:grid;grid-template-columns:minmax(160px,210px) minmax(0,1fr);gap:18px;align-items:start}
+.profileSide{display:flex;flex-direction:column;gap:10px}
+.profileArt{width:100%;aspect-ratio:4/5;object-fit:cover;border:9px solid #f8d1e5;outline:3px ridge #c5c5d1;background:#f3b2d0}
+.profileMain{min-width:0}
+.profileMain h3{font-family:Georgia,serif;font-style:italic;color:var(--rv-hot);font-size:20px}
+.intoList{display:grid;gap:8px;margin:10px 0 20px}
+.intoRow{display:flex;justify-content:space-between;gap:12px;text-align:left;align-items:center;width:100%;border-radius:7px}
+.intoRow span{font-weight:normal;font-size:12px}
+.backBtn{margin-bottom:14px}
+.profileSide .btnLink{display:block;text-align:center;text-decoration:none;padding:10px;border:2px outset #e6dbe5;background:linear-gradient(#fff,#cac8d1 50%,#f5c1da);color:#6b2348;border-radius:7px;font-weight:bold}
+.hero{border-bottom:9px solid #d35b91}
+.hero:before{content:"";position:absolute;left:0;right:0;bottom:0;height:8px;background-image:url("https://commons.wikimedia.org/wiki/Special:FilePath/Leopard_Icon.svg");background-size:55px 55px;opacity:.7;pointer-events:none}
+@media(max-width:600px){.profile{grid-template-columns:1fr}.profileSide{flex-direction:row;flex-wrap:wrap}.profileArt{width:130px}.profileSide .btnLink{flex:1}}
