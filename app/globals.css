@@ -150,3 +150,11 @@ button:active,.homeContact a:active{transform:translate(1px,1px);box-shadow:none
  .folderGrid{grid-template-columns:1fr}
 }
 @media(prefers-reduced-motion:reduce){button{transition:none}}
+
+
+/* Real premade leopard-print artwork, Brandonmack, CC BY-SA 3.0.
+   Source: https://commons.wikimedia.org/wiki/File:Leopard_Icon.svg */
+.hero{border-bottom:12px solid #b64b83}
+.hero:before{content:"";position:absolute;left:0;right:0;bottom:0;height:10px;background-image:url("https://commons.wikimedia.org/wiki/Special:FilePath/Leopard_Icon.svg");background-size:68px 68px;background-position:center;opacity:.85;pointer-events:none}
+.explorePanel{border-top:10px solid transparent;border-image:none}
+.explorePanel:before{content:"";display:block;height:11px;margin:-15px -15px 14px;background-image:url("https://commons.wikimedia.org/wiki/Special:FilePath/Leopard_Icon.svg");background-size:72px 72px;background-position:center}
