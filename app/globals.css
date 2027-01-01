@@ -79,3 +79,74 @@ button:active{box-shadow:none;transform:translate(1px,1px);border-color:#ad6a90 
 @keyframes cd-change{0%{opacity:1;transform:scale(1) rotate(0)}45%{opacity:.2;transform:scale(.75) rotate(95deg)}55%{opacity:.2;transform:scale(.75) rotate(-95deg)}100%{opacity:1;transform:scale(1) rotate(0)}}
 @media(max-width:480px){.discStage{width:124px;height:124px;flex-basis:124px}.realDisc{width:112px;height:112px}.discLabel{width:37px;height:37px}.jukeboxMain{align-items:center}}
 @media(prefers-reduced-motion:reduce){.realDisc,.discChanging .realDisc{animation:none}}
+
+
+/* McBling visual system v1: single set of design tokens.
+   Textures here are decorative CSS patterns, not third-party illustrations. */
+:root{
+ --pink-hot:#d93c86;--pink-mid:#ef8bb9;--pink-soft:#f8c9df;
+ --rose:#b8497e;--wine:#762448;--cream:#fff6f8;
+ --silver:#d5d3da;--silver-light:#f7f6f8;--silver-dark:#8d8997;
+ --edge:#c77b9f;--ink:#622344;
+}
+body{background:linear-gradient(135deg,#f6c8de 0%,#f9dce9 50%,#f1b7d1 100%);color:var(--ink)}
+.site{max-width:1060px;padding:12px}
+.hero{background:linear-gradient(115deg,#9c2b65 0%,#d34a8c 55%,#ec94bc 100%);border:3px solid var(--silver-light);outline:1px solid #a65381;box-shadow:0 3px 0 #a45c81;border-radius:5px}
+.hero:after{display:none}
+.hero h1{color:#fff8fb;text-shadow:1px 2px #70224c;font-family:Georgia,serif;font-style:italic}
+.mastheadEyebrow,.mastheadSub{color:#ffe8f2}
+.mainNav{gap:7px;margin:14px 0}
+button,.homeContact a{
+ color:#67284b;background:linear-gradient(180deg,#ffeaf3 0%,#f4b7d3 55%,#e8a1c5 100%);
+ border:2px solid;border-color:#fff7fb #a46a89 #a46a89 #fff7fb;
+ border-radius:5px;box-shadow:1px 1px 0 #c289a5;
+ text-shadow:none;font-weight:bold;
+}
+button:active,.homeContact a:active{transform:translate(1px,1px);box-shadow:none;border-color:#a46a89 #fff7fb #fff7fb #a46a89}
+.mainNav button[aria-pressed=true],.collectionControls button[aria-pressed=true]{
+ background:linear-gradient(#d775a6,#f3b9d5);border-color:#a35c81 #ffeaf4 #ffeaf4 #a35c81
+}
+.mainNav .soundToggle{
+ background:linear-gradient(#f6f5f8,#ceccd4 70%,#b4b1bd);
+ color:#494452;border-color:#fff #817e8b #817e8b #fff
+}
+.panel,.explorePanel,.trackEditor,.importer{
+ background:var(--cream);border:2px solid var(--edge);border-radius:5px;
+ box-shadow:1px 2px 0 #dba9c1
+}
+.panel h2,.explorePanel>h2,.jukeboxBar{
+ background:linear-gradient(90deg,#c0bdc8,#f3f1f5 45%,#b5b1bd);
+ color:#5f2546;border:1px solid #9994a3;box-shadow:inset 1px 1px #fff;
+ padding:9px 12px;letter-spacing:.02em
+}
+.explorePanel{border-top:5px solid #aa4579}
+.folder{
+ background:linear-gradient(#fff0f7,#f7d7e7);
+ border:1px solid #dba0bd;box-shadow:1px 1px #edbed3;border-radius:3px
+}
+.folder:before{width:5px;background:linear-gradient(#f9d2e3,#b7457b)}
+.folder h3{color:var(--wine)}
+.entry{background:#fffafd;border:1px solid #dcb0c7;border-radius:3px;box-shadow:none}
+.entryCategory,.entryTags span{color:#8d4269}
+.jukebox{
+ background:linear-gradient(#f5f3f6,#d5d2dc 24%,#f2c6dc 25%,#f5d7e5);
+ border:3px ridge #b5aebb;box-shadow:2px 3px 0 #b881a1;
+}
+.jukeboxBar{margin:-3px -3px 10px;background:linear-gradient(90deg,#a73d76,#e58bb9);color:#fff}
+.discStage{background:linear-gradient(135deg,#f5f4f7,#c6c2cf,#f4d9e7);border-color:#a6a0ae}
+.collectionControls select,.jukeboxPlaylist select,.contactForm select,input,textarea{
+ background:#fffafd;border-color:#d9a5c1;color:var(--ink)
+}
+.homeFeature{gap:14px}
+.featureArt{display:none}
+.homeFeature{grid-template-columns:1fr}
+.homeFeatureText{padding:6px 0}
+.homeIntro{max-width:690px}
+.homeContact{margin-bottom:8px}
+@media(max-width:700px){
+ .site{padding:8px}
+ .mainNav{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .mainNav>button{min-width:0}
+ .folderGrid{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){button{transition:none}}
