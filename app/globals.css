@@ -58,12 +58,5 @@ button:active{box-shadow:none;transform:translate(1px,1px);border-color:#ad6a90 
 .fashionBanner>span{position:absolute;left:4%;top:18%;font:bold italic clamp(17px,4vw,30px) Georgia,serif;max-width:47%;line-height:1.12;color:#fff2f8;text-shadow:2px 2px 0 #9d3b71;transform:rotate(-5deg)}
 @media(max-width:700px){.fashionBanner{min-height:120px}.fashionBanner svg{max-height:150px}}
 
-/* CC0 leopard-print artwork by OpenClipart, sourced via FreeSVG.
-   Source: https://freesvg.org/leopard-skin-image
-   A small decorative trim only; readable surfaces remain plain. */
-.hero{position:relative;overflow:hidden}
-.hero:after{content:"";position:absolute;right:0;top:0;bottom:0;width:24px;background-color:#f4bfd6;background-image:url("https://freesvg.org/img/leopard-skin-image.png");background-size:100px;opacity:.38;pointer-events:none}
-.explorePanel{border-top:6px solid #a83c79}
-.folder{position:relative}
-.folder:before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:linear-gradient(#f7d4e6,#b64d88)}
-.folder h3:before{content:"";margin:0}
+/* Art-library phase: use subtle decorative trims until exact assets are licensed and verified. */
+.explorePanel{border-top:6px solid #a83c79}.folder{position:relative}.folder:before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:linear-gradient(#f7d4e6,#b64d88)}
