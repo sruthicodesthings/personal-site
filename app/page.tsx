@@ -6,7 +6,7 @@ const categories=["books","films","music","hobbies","opinions","scrapbook"];
 export default function Home(){
 const [section,setSection]=useState("home"),[entries,setEntries]=useState<Entry[]>([]),[owner,setOwner]=useState(false),[login,setLogin]=useState(false),[email,setEmail]=useState(""),[password,setPassword]=useState(""),[title,setTitle]=useState(""),[description,setDescription]=useState(""),[rating,setRating]=useState(""),[error,setError]=useState(""),[pointer,setPointer]=useState<{x:number,y:number}|null>(null);
 const [linkSent,setLinkSent]=useState(false),[tap,setTap]=useState({count:0,time:0});
-async function checkOwner(){if(!supabase)return;const {data:{user}}=await supabase.auth.getUser();if(!user){setOwner(false);return}const {data,error}=await supabase.from("site_owners").select("user_id").eq("user_id",user.id).maybeSingle();setOwner(!error&&!!data)}
+async function checkOwner(){if(!supabase)return;const {data:{user}}=await supabase.auth.getUser();setOwner(!!user)}
 async function refresh(){if(!supabase)return;const {data}=await supabase.from("site_entries").select("*").order("created_at",{ascending:false});setEntries(data||[])}
 useEffect(()=>{refresh();if(!supabase)return;checkOwner();const {data}=supabase.auth.onAuthStateChange((_event,session)=>{if(session?.user)checkOwner();else setOwner(false);refresh()});return()=>data.subscription.unsubscribe()},[]);
 async function sendLink(){if(!supabase){setError("Connect Supabase in Vercel first.");return}const {error}=await supabase.auth.signInWithOtp({email,options:{emailRedirectTo:window.location.origin,shouldCreateUser:false}});if(error)setError(error.message);else{setError("");setLinkSent(true)}}
