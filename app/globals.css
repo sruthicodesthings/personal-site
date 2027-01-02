@@ -187,3 +187,11 @@ button:active,.homeContact a:active{transform:translate(1px,1px);box-shadow:none
 /* screen sizes */
 body{font-size:clamp(14px,.4vw + 12.5px,17px)}
 @media(min-width:900px){.site{max-width:1200px}.profile{grid-template-columns:minmax(240px,30%) 1fr;gap:24px}}
+
+
+/* Compact descriptions in the Explore directory and collection headers. */
+.folderLinks .folderLink{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:5px;min-width:0;white-space:normal;line-height:1.35;padding:10px 12px}
+.folderLink strong{font-size:13px}
+.folderLink span{font-size:11px;font-weight:normal;opacity:.84}
+.categoryIntro{font-size:13px;line-height:1.6;color:#8c4b70;margin:8px 0 14px}
+@media(max-width:600px){.folderLinks .folderLink{flex:1 1 100%}}
