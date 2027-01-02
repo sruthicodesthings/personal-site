@@ -195,3 +195,11 @@ body{font-size:clamp(14px,.4vw + 12.5px,17px)}
 .folderLink span{font-size:11px;font-weight:normal;opacity:.84}
 .categoryIntro{font-size:13px;line-height:1.6;color:#8c4b70;margin:8px 0 14px}
 @media(max-width:600px){.folderLinks .folderLink{flex:1 1 100%}}
+
+
+/* Explore: equal-sized buttons, descriptions outside the clickable area. */
+.folderLinks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:stretch}
+.folderEntry{min-width:0;display:flex;flex-direction:column;gap:5px}
+.folderEntry .folderLink{display:flex;align-items:center;justify-content:center;width:100%;min-height:43px;height:43px;padding:7px 10px;box-sizing:border-box;text-align:center;white-space:normal;line-height:1.15;font-size:12px;font-weight:bold}
+.folderDescription{font-size:11px;line-height:1.45;font-weight:normal;color:#87496b;margin:0 3px;overflow-wrap:anywhere}
+@media(max-width:850px){.folderLinks{grid-template-columns:1fr}}
