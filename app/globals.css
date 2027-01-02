@@ -176,11 +176,14 @@ button:active,.homeContact a:active{transform:translate(1px,1px);box-shadow:none
 .hero:before{content:"";position:absolute;left:0;right:0;bottom:0;height:8px;background-image:url("https://commons.wikimedia.org/wiki/Special:FilePath/Leopard_Icon.svg");background-size:55px 55px;opacity:.7;pointer-events:none}
 @media(max-width:600px){.profile{grid-template-columns:1fr}.profileSide{flex-direction:row;flex-wrap:wrap}.profileArt{width:130px}.profileSide .btnLink{flex:1}}
 
-
-/* Polished player mechanics: rotate artwork and label together. */
-.discRotor{position:absolute;inset:6px;display:grid;place-items:center;will-change:transform}
-.discRotor .realDisc{width:100%;height:100%;animation:none!important;transform:none!important}
-.discRotor .discLabel{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:2}
-.discRotor .discHub{z-index:3}
-.discChanging .discRotor{animation:cd-change .65s ease-in-out}
-@media(prefers-reduced-motion:reduce){.discChanging .discRotor{animation:none}}
+/* spinning CD */
+.discStage{position:relative;width:180px;height:180px;flex:0 0 180px;margin:auto}
+.discSpin{position:absolute;inset:0;display:grid;place-items:center}
+.discSpin .realDisc{width:164px;height:164px;animation:none}
+.discChanging .discSpin{animation:swap .9s ease-in-out}
+.discChanging .realDisc{animation:none}
+.discChanging .discLabel{opacity:1}
+@keyframes swap{44%{transform:translateX(120%);opacity:0}45%{transform:translateY(-120%);opacity:0}}
+/* screen sizes */
+body{font-size:clamp(14px,.4vw + 12.5px,17px)}
+@media(min-width:900px){.site{max-width:1200px}.profile{grid-template-columns:minmax(240px,30%) 1fr;gap:24px}}
